@@ -46,7 +46,7 @@ Live now: [HandOff](https://fanhandoff.com) and [GetAMurshid](https://getamurshi
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/title-activity.svg"><img src="assets/light/title-activity.svg" width="100%" alt="Activity"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/activity.svg"><img src="assets/light/activity.svg" width="100%" alt="GitHub contribution calendar. 524 contributions in a year; 87 active days; 8 days, longest streak; 7 days, current streak"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/activity.svg"><img src="assets/light/activity.svg" width="100%" alt="GitHub contribution calendar. 548 contributions in a year; 89 active days; 9 days, longest streak; 9 days, current streak"></picture>
 
 <a name="contact"></a>
 
